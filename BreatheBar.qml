@@ -3,7 +3,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "mathew.breathe"
+  moduleName: "omabreathe"
 
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
@@ -13,10 +13,10 @@ BarWidget {
     anchors.fill: parent
     bar: root.bar
     text: "󱅻"
-    tooltipText: "Breathe"
+    tooltipText: "Omabreathe"
     onPressed: function(mouseButton) {
       if (!root.bar) return
-      root.bar.run("omarchy-shell shell toggle mathew.breathe '{}'")
+      root.bar.run("omarchy-shell shell toggle omabreathe '{}'")
     }
   }
 }

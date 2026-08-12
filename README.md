@@ -1,4 +1,4 @@
-# Breathe
+# Omabreathe
 
 A [resonance breathing](https://en.wikipedia.org/wiki/Resonant_frequency_breathing) session overlay for [Omarchy](https://omarchy.org/).
 
@@ -15,7 +15,7 @@ omarchy plugin add https://github.com/matiacone/omarchy-breathe.git --enable --y
 The bar widget lands in the center section by default. Move it if you want:
 
 ```bash
-omarchy bar move mathew.breathe --section center --before omarchy.indicators
+omarchy bar move omabreathe --section center --before omarchy.indicators
 ```
 
 ## Use
@@ -23,7 +23,7 @@ omarchy bar move mathew.breathe --section center --before omarchy.indicators
 Click the lotus icon in the bar, or toggle the overlay from a terminal or keybinding:
 
 ```bash
-omarchy-shell shell toggle mathew.breathe '{}'
+omarchy-shell shell toggle omabreathe '{}'
 ```
 
 On the setup screen:
@@ -47,16 +47,16 @@ Default pace is 6 breaths per minute (a 10-second cycle: 5 seconds in, 5 seconds
 ## Update
 
 ```bash
-omarchy plugin update mathew.breathe
+omarchy plugin update omabreathe
 ```
 
 ## Uninstall
 
 ```bash
-omarchy plugin remove mathew.breathe
+omarchy plugin remove omabreathe
 ```
 
-This removes the plugin checkout from `~/.config/omarchy/plugins/mathew.breathe/` and disables the overlay and bar widget. It does not change other Omarchy settings.
+This removes the plugin checkout from `~/.config/omarchy/plugins/omabreathe/` and disables the overlay and bar widget. It does not change other Omarchy settings.
 
 ## License
 

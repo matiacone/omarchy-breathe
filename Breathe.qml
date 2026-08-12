@@ -69,7 +69,7 @@ Item {
     root.stop()
     root.opened = false
     if (root.shell && typeof root.shell.hide === "function")
-      root.shell.hide((root.manifest && root.manifest.id) || "mathew.breathe")
+      root.shell.hide((root.manifest && root.manifest.id) || "omabreathe")
   }
 
   function toggle() {
@@ -129,7 +129,7 @@ Item {
     visible: root.opened
     anchors { top: true; bottom: true; left: true; right: true }
     color: "transparent"
-    WlrLayershell.namespace: "mathew-breathe"
+    WlrLayershell.namespace: "omabreathe"
     WlrLayershell.layer: WlrLayer.Overlay
     WlrLayershell.keyboardFocus: WlrKeyboardFocus.Exclusive
     exclusionMode: ExclusionMode.Ignore

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "mathew.breathe",
-  "name": "Breathe",
-  "version": "1.0.0",
+  "id": "omabreathe",
+  "name": "Omabreathe",
+  "version": "1.1.0",
   "author": "Mathew",
   "license": "MIT",
   "description": "Resonance breathing session overlay with audio cues",
@@ -16,7 +16,7 @@
     "barWidget": "BreatheBar.qml"
   },
   "barWidget": {
-    "displayName": "Breathe",
+    "displayName": "Omabreathe",
     "description": "Start a resonance breathing session",
     "category": "Wellness",
     "allowMultiple": false,
